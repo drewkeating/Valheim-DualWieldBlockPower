@@ -1,0 +1,11 @@
+﻿{
+    "name": "DualWieldBlockPower",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/drewkeating/Valheim-DualWieldBlockPower",
+    "description": "Companion for Dual Wield: two dual-wielded weapons add their block power together, scaled by a configurable percentage. Server-synced.",
+    "dependencies": [
+        "denikson-BepInExPack_Valheim-5.4.2360",
+        "ValheimModding-Jotunn-2.30.2",
+        "Smoothbrain-DualWield-1.0.12"
+    ]
+}
